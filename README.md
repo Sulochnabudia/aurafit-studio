@@ -4,7 +4,7 @@ A responsive React web application for a modern yoga, movement, and strength stu
 
 ## Live Links
 - **Live Website (Vercel):** [https://vercel.app](https://vercel.app) *(Replace with your exact Vercel URL after deployment)*
-- **GitHub Repository:** [https://github.com](https://github.com)
+- **GitHub Repository:** (https://github.com/Sulochnabudia/aurafit-studio)
 
 ---
 
