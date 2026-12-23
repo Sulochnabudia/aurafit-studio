@@ -80,4 +80,4 @@ aurafit-studio/
    ```bash
    npm run dev
    ```
-   - Open your browser and visit: **`http://localhost:5173/`**
+   - Open your browser and visit: **  ➜  http://localhost:5173/   **
