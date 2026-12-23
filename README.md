@@ -3,8 +3,8 @@
 A responsive React web application for a modern yoga, movement, and strength studio featuring full **Firebase Authentication**, protected member routes, and dynamic user states.
 
 ## Live Links
-- **Live Website (Vercel):** [https://vercel.app](https://vercel.app) *(Replace with your exact Vercel URL after deployment)*
-- **GitHub Repository:** (https://github.com/Sulochnabudia/aurafit-studio)
+- **Live Website (Vercel):**    https://aurafit-studio-mjia1hvmz-sulochna-budia.vercel.app
+- **GitHub Repository:** https://github.com/Sulochnabudia/aurafit-studio
 
 ---
 
